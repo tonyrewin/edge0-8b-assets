@@ -1,6 +1,6 @@
-# Tanais Edge0-8B-A1B assets
+# Edge0-8B-A1B assets
 
-Pre-converted GGUF assets for the local Edge0-8B-A1B brain of the Tanais app.
+Pre-converted GGUF assets for the local Edge0-8B-A1B inference.
 
 Source model: [Edge0/Edge0-8B-A1B-preview](https://huggingface.co/Edge0/Edge0-8B-A1B-preview) (Apache-2.0) by Edge0-AI.
 Converted with Edge0's own 8B converter (`convert_mlx_to_gguf.py` / `lora_mlx_to_gguf.py` / `prerouter.py`).
